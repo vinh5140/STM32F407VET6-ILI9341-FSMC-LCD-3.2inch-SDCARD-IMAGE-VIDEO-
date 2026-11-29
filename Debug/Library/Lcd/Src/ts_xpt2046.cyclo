@@ -1,0 +1,9 @@
+../Library/Lcd/Src/ts_xpt2046.c:106:6:TS_IO_Delay	2
+../Library/Lcd/Src/ts_xpt2046.c:139:6:TsWrite8	1
+../Library/Lcd/Src/ts_xpt2046.c:160:10:TsRead16	1
+../Library/Lcd/Src/ts_xpt2046.c:250:6:TS_IO_Init	1
+../Library/Lcd/Src/ts_xpt2046.c:292:10:TS_IO_GetX	1
+../Library/Lcd/Src/ts_xpt2046.c:304:10:TS_IO_GetY	1
+../Library/Lcd/Src/ts_xpt2046.c:316:10:TS_IO_GetZ1	1
+../Library/Lcd/Src/ts_xpt2046.c:328:10:TS_IO_GetZ2	1
+../Library/Lcd/Src/ts_xpt2046.c:342:9:TS_IO_DetectToch	2

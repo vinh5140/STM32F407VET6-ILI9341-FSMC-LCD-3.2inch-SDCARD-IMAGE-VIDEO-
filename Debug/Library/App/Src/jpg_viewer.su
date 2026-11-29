@@ -1,0 +1,5 @@
+../Library/App/Src/jpg_viewer.c:46:13:JPG_ViewerErrorExit	8	static
+../Library/App/Src/jpg_viewer.c:52:16:JPG_ViewerBuildPath	24	static
+../Library/App/Src/jpg_viewer.c:184:9:JPG_ViewerInit	16	static
+../Library/App/Src/jpg_viewer.c:210:9:JPG_ViewerDisplay	4200	static
+../Library/App/Src/jpg_viewer.c:254:9:JPG_ViewerPlayMjpeg	4224	static

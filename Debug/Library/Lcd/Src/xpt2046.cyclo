@@ -1,0 +1,10 @@
+../Library/Lcd/Src/xpt2046.c:51:17:xpt2046_ReadID	1
+../Library/Lcd/Src/xpt2046.c:57:13:xpt2046_Reset	1
+../Library/Lcd/Src/xpt2046.c:82:16:xpt2046_TS_GetITStatus	1
+../Library/Lcd/Src/xpt2046.c:73:13:xpt2046_TS_GetXY	1
+../Library/Lcd/Src/xpt2046.c:67:16:xpt2046_TS_DetectTouch	1
+../Library/Lcd/Src/xpt2046.c:45:13:xpt2046_Init	1
+../Library/Lcd/Src/xpt2046.c:83:13:xpt2046_TS_DisableIT	1
+../Library/Lcd/Src/xpt2046.c:62:13:xpt2046_TS_Start	1
+../Library/Lcd/Src/xpt2046.c:80:13:xpt2046_TS_EnableIT	1
+../Library/Lcd/Src/xpt2046.c:81:13:xpt2046_TS_ClearIT	1
